@@ -2,6 +2,11 @@
 
 Interactive file uploader with drag-and-drop support, real-time image previews, and individual file removal.
 
+
+## Preview
+
+![drag-drop-image-uploader Preview](./docs/preview.png)
+
 ## Features
 
 - Drag and drop files onto the upload zone
